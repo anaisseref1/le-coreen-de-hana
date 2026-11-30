@@ -165,17 +165,19 @@
   };
 
   function guardSpeakingAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     const understanding = localStorage.getItem(UNDERSTANDING_KEY);
     const listeningExercise = localStorage.getItem(LISTENING_EXERCISE_KEY);
 
     if (understanding !== "completed") {
-      window.location.replace("chapitre-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (listeningExercise !== "completed") {
-      window.location.replace("ecoute-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     return true;
@@ -506,5 +508,6 @@
     renderStep();
   }
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

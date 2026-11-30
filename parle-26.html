@@ -1059,6 +1059,8 @@
     }
   }
   function guardSpeakingAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (localStorage.getItem(UNDERSTANDING_KEY) !== "completed") {
       window.location.href = "chapitre-26.html";
       return false;
@@ -1101,6 +1103,7 @@
 })();
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

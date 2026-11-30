@@ -521,6 +521,8 @@
   let speakingHelp = Number(localStorage.getItem(helpKey) || 0);
 
   function guardSpeakingPage() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (localStorage.getItem(understandingKey) !== "completed") {
       window.location.href = "chapitre-31.html";
       return false;
@@ -1107,5 +1109,6 @@
     };
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

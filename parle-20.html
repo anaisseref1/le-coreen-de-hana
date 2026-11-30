@@ -597,15 +597,15 @@
     "hanaKorean_chapter20_speakingHelp";
 
   function guardSpeakingAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (
       localStorage.getItem(
         UNDERSTANDING_KEY
       ) !== "completed"
     ) {
-      window.location.replace(
-        "chapitre-20.html"
-      );
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (
@@ -613,10 +613,8 @@
         LISTENING_EXERCISE_KEY
       ) !== "completed"
     ) {
-      window.location.replace(
-        "ecoute-20.html"
-      );
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     return true;
@@ -1582,6 +1580,7 @@
     );
   }
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

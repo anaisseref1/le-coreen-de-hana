@@ -22,4 +22,5 @@ function speak(text){const u=new SpeechSynthesisUtterance(text);u.lang="ko-KR";u
 function refresh(){if(localStorage.getItem(SPEAKING_KEY)==="completed"){complete.textContent="✅ Oral validé";next.style.display="block";}if(window.HanaChapterProgress)HanaChapterProgress.render();}
 complete.onclick=()=>{localStorage.setItem(SPEAKING_KEY,"completed");if(localStorage.getItem(MISTAKES_KEY)===null)localStorage.setItem(MISTAKES_KEY,"0");if(localStorage.getItem(HELP_KEY)===null)localStorage.setItem(HELP_KEY,"0");refresh();};next.onclick=()=>window.location.href="ecriture-27.html";window.addEventListener("pageshow",refresh);refresh();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

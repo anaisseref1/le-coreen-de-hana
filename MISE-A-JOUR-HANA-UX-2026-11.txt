@@ -1,0 +1,41 @@
+LE CORÉEN DE HANA — MISE À JOUR NOVEMBRE 2026
+=================================================
+
+Cette archive est une COPIE du projet ; elle ne modifie pas votre site GitHub en ligne.
+Remplacer les fichiers du dépôt en conservant leurs noms et leur arborescence.
+Faire une sauvegarde avant déploiement.
+
+MODIFICATIONS
+- Nouveau fichier partagé hana-ux.js, chargé dans les pages des 198 chapitres.
+- Bouton « ⏭️ Passer au suivant » près des microphones des pages d'oral compatibles.
+- Les sauts sont comptabilisés séparément dans localStorage :
+  hanaKorean_chapterN_parle_skipped ou hanaKorean_chapterN_utilise_skipped.
+  Un exercice passé n'est pas présenté comme une prononciation validée dans la note de bilan.
+- Espaces superflus et ponctuation simple assouplis dans plusieurs validations écrites ;
+  les zones de texte sont normalisées avant vérification.
+- Étapes internes d'un chapitre : boutons déverrouillés dans chapter-progress.js.
+  Certaines anciennes vérifications d'accès internes sont assouplies.
+- Les chapitres suivants conservent leurs règles de déverrouillage d'origine dans l'itinéraire.
+- Redirection directe au chapitre suivant pour plusieurs pages finales « Je l'utilise »;
+  ajout d'un lien au chapitre suivant lorsque le chapitre est marqué terminé.
+- Aucune réinitialisation de la progression localStorage.
+
+IMPORTANT
+- 198 chapitres avec des architectures hétérogènes, dont des pages simplifiées sans micro.
+  Le bouton de passage n'est ajouté que là où un bouton de reconnaissance vocale est identifié.
+- Les tests réalisés sont des vérifications statiques de syntaxe JavaScript : le comportement
+  final doit être vérifié sur l'application, notamment sur iPhone.
+- L'appli garde ses fonctions d'origine ; cette mise à jour ne change pas la reconnaissance
+  vocale ni les voix iOS elles-mêmes.
+- La sauvegarde de la progression reste locale au navigateur/appareil.
+
+TEST CONSEILLÉ AVANT PUBLICATION
+1. Ouvrir parle-5.html : essayer le micro puis « Passer au suivant » sur plusieurs étapes.
+2. Ouvrir utilise-5.html : vérifier le passage des missions orales.
+3. Vérifier l'écriture avec plusieurs espaces et une réponse incorrecte.
+4. Terminer un chapitre et contrôler la navigation vers le suivant.
+5. Vérifier que les chapitres futurs ne sont pas prématurément débloqués.
+6. Vérifier qu'un chapitre déjà validé reste validé sur le même navigateur.
+
+REMARQUE : Les pages de futurs chapitres utilisent parfois des modèles allégés.
+Les fonctionnalités supplémentaires y dépendent des contrôles existants.
