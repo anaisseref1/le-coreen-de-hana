@@ -40,4 +40,5 @@ const c=document.getElementById("completeButton"),n=document.getElementById("nex
 function refresh(){if(localStorage.getItem(KEY)==="completed"){c.disabled=true;c.textContent="✅ Écoute terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 c.onclick=()=>{localStorage.setItem(KEY,"completed");refresh()};n.onclick=()=>location.href="exercice-ecoute-40.html";refresh();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>
