@@ -26,4 +26,5 @@ let saved={};try{saved=JSON.parse(localStorage.getItem(F)||"{}")}catch(e){}
 ids.forEach(id=>{const el=document.getElementById(id);el.value=saved[id]||"";el.oninput=()=>{const x={};ids.forEach(k=>x[k]=document.getElementById(k).value);localStorage.setItem(F,JSON.stringify(x))}});
 function r(){if(localStorage.getItem(COMP)==="completed"){b.disabled=true;b.textContent="✅ Chapitre 54 terminé";s.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 b.onclick=()=>{localStorage.setItem(USE,"completed");localStorage.setItem(MIS,"completed");localStorage.setItem(COMP,"completed");r()};s.onclick=()=>location.href="resume-54.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

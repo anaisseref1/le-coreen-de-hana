@@ -101,6 +101,8 @@ const HINTS_KEY="hanaKorean_chapter32_missionHints";
 const FREE_KEY="hanaKorean_chapter32_missionFreeAnswer";
 
 function guardMissionPage(){
+    return true; // Étapes du chapitre accessibles librement.
+
   const required=[UNDERSTANDING_KEY,LISTENING_EXERCISE_KEY,SPEAKING_KEY,WRITING_KEY,REVIEW_KEY];
   if(required.some(key=>localStorage.getItem(key)!=="completed")){
     window.location.href="revision-32.html";
@@ -198,5 +200,6 @@ window.addEventListener("pageshow",()=>{
 
 if(window.HanaChapterProgress)HanaChapterProgress.render();
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

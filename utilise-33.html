@@ -89,6 +89,8 @@ const COMPLETED_KEY="hanaKorean_chapter33_completed";
 const FREE_KEY="hanaKorean_chapter33_missionFreeAnswer";
 
 function guardMissionPage(){
+    return true; // Étapes du chapitre accessibles librement.
+
   const required=[UNDERSTANDING_KEY,LISTENING_EXERCISE_KEY,SPEAKING_KEY,WRITING_KEY,REVIEW_KEY];
   if(required.some(k=>localStorage.getItem(k)!=="completed")){
     window.location.href="revision-33.html";
@@ -150,5 +152,6 @@ summary.addEventListener("click",()=>window.location.href="resume-33.html");
 window.addEventListener("pageshow",()=>{if(guardMissionPage()){migrate();if(localStorage.getItem(USE_KEY)==="completed")completedState();if(window.HanaChapterProgress)HanaChapterProgress.render();}});
 if(window.HanaChapterProgress)HanaChapterProgress.render();
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

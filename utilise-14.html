@@ -823,7 +823,7 @@
     <button
       class="route-button"
       type="button"
-      onclick="window.location.href='itineraire.html#module2'"
+      onclick="window.location.href='chapitre-15.html'"
     >
       🌿 Retour à mon itinéraire
     </button>
@@ -879,20 +879,22 @@
 
 
   function guardMissionAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
 
     if (localStorage.getItem(UNDERSTANDING_KEY) !== "completed") {
-      window.location.replace("chapitre-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (localStorage.getItem(LISTENING_EXERCISE_KEY) !== "completed") {
-      window.location.replace("ecoute-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (localStorage.getItem(SPEAKING_KEY) !== "completed") {
-      window.location.replace("parle-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (localStorage.getItem(WRITING_KEY) !== "completed") {
@@ -901,8 +903,8 @@
     }
 
     if (localStorage.getItem(REVIEW_KEY) !== "completed") {
-      window.location.replace("revision-14.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     return true;
@@ -1301,6 +1303,7 @@
   }
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

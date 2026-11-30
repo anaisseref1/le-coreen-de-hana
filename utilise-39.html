@@ -7,4 +7,5 @@
 <script src="chapter-progress.js"></script><script>
 const req=["hanaKorean_chapter39_understanding","hanaKorean_chapter39_listeningExercise","hanaKorean_chapter39_speaking","hanaKorean_chapter39_writing","hanaKorean_chapter39_review"],USE="hanaKorean_chapter39_use",MIS="hanaKorean_chapter39_mission",COMP="hanaKorean_chapter39_completed",F="hanaKorean_chapter39_missionFreeAnswer";if(req.some(k=>localStorage.getItem(k)!=="completed"))location.href="revision-39.html";const f=document.getElementById("free"),b=document.getElementById("finish"),s=document.getElementById("summary");f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(USE)==="completed"||localStorage.getItem(COMP)==="completed"){b.disabled=true;b.textContent="✅ Chapitre 39 terminé";s.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}b.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(USE,"completed");localStorage.setItem(MIS,"completed");localStorage.setItem(COMP,"completed");r()};s.onclick=()=>location.href="resume-39.html";r();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

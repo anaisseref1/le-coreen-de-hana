@@ -13,4 +13,5 @@
 const USE="hanaKorean_chapter48_use",MIS="hanaKorean_chapter48_mission",COMP="hanaKorean_chapter48_completed",F="hanaKorean_chapter48_missionFreeAnswer",f=document.getElementById("free"),b=document.getElementById("finish"),s=document.getElementById("summary");
 f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(USE)==="completed"||localStorage.getItem(COMP)==="completed"){b.disabled=true;b.textContent="✅ Chapitre 48 terminé";s.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 b.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(USE,"completed");localStorage.setItem(MIS,"completed");localStorage.setItem(COMP,"completed");r()};s.onclick=()=>location.href="resume-48.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

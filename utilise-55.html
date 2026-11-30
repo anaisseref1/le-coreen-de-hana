@@ -9,4 +9,5 @@
 <button id="finish" style="width:100%">✅ Terminer le chapitre 55</button><button id="summary" style="display:none;width:100%">📚 Résumé</button></main>
 <script src="chapter-progress.js"></script><script>
 const U="hanaKorean_chapter55_use",M="hanaKorean_chapter55_mission",C="hanaKorean_chapter55_completed",F="hanaKorean_chapter55_missionFree",f=document.getElementById("free"),b=document.getElementById("finish"),s=document.getElementById("summary");f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(C)==="completed"){b.disabled=true;b.textContent="✅ Chapitre 55 terminé";s.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}b.onclick=()=>{localStorage.setItem(U,"completed");localStorage.setItem(M,"completed");localStorage.setItem(C,"completed");r()};s.onclick=()=>location.href="resume-55.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

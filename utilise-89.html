@@ -10,4 +10,5 @@ const C="hanaKorean_chapter89_completed",F="hanaKorean_chapter89_missionFree";co
 function calc(){const n=sels.reduce((a,x)=>a+Number(x.value),0);total.textContent="TOTAL : "+n+"/30";localStorage.setItem("hanaKorean_chapter89_communicationScore",String(n))}sels.forEach(x=>x.onchange=calc);
 const saved=localStorage.getItem("hanaKorean_chapter89_communicationScore");if(saved){let left=Number(saved);sels.forEach((x,i)=>{let v=Math.max(1,Math.min(5,Math.round(left/(6-i))));x.value=String(v);left-=v})}calc();
 function r(){if(localStorage.getItem(C)==="completed"){finish.disabled=true;summary.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}finish.onclick=()=>{localStorage.setItem("hanaKorean_chapter89_use","completed");localStorage.setItem("hanaKorean_chapter89_mission","completed");localStorage.setItem(C,"completed");localStorage.setItem("hanaKorean_badge8_unlocked","true");r()};summary.onclick=()=>location.href="resume-89.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>
