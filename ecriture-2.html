@@ -334,9 +334,7 @@
         "hanaKorean_chapter2_speaking"
       ) !== "completed"
     ) {
-      window.location.replace(
-        "chapitre-2.html"
-      );
+      /* Navigation entre les étapes désormais libre. */
     }
   </script>
 
@@ -1016,7 +1014,7 @@
     return text
       .trim()
       .replace(/[.!?。！？]/g, "")
-      .replace(/\s+/g, " ");
+      .replace(/\s+/g, "");
 
   }
 
@@ -1194,7 +1192,7 @@
 
 
     if (
-      answer === "이름이 뭐예요"
+      HanaUX.equalKorean(answer, "이름이 뭐예요")
     ) {
 
       success(
@@ -1249,8 +1247,7 @@
 
 
     if (
-      answer ===
-      "어느 나라 사람이에요"
+      HanaUX.equalKorean(answer, "어느 나라 사람이에요")
     ) {
 
       success(
@@ -1485,8 +1482,7 @@
 
 
     if (
-      sentence ===
-      "저는 프랑스 사람이에요"
+      HanaUX.equalKorean(sentence, "저는 프랑스 사람이에요")
     ) {
 
       success(
@@ -1538,8 +1534,7 @@
 
 
     if (
-      answer ===
-      "어느 나라 사람이에요"
+      HanaUX.equalKorean(answer, "어느 나라 사람이에요")
     ) {
 
       success(
@@ -1822,6 +1817,7 @@
 
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>
