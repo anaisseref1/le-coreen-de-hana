@@ -144,17 +144,8 @@
   }
 
   function stepUnlocked(chapterNumber, stepIndex) {
-    if (stepIndex === 0) {
-      return true;
-    }
-
-    const previousStep =
-      STEP_DEFINITIONS[stepIndex - 1];
-
-    return stepCompleted(
-      chapterNumber,
-      previousStep.id
-    );
+    // Étapes libres au sein du chapitre; le chapitre suivant reste verrouillé.
+    return true;
   }
 
   function createPathContainer() {

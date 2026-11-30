@@ -1238,16 +1238,16 @@
 
 
   function guardListeningAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
 
     if (
       localStorage.getItem(
         UNDERSTANDING_KEY
       ) !== "completed"
     ) {
-      window.location.replace(
-        "chapitre-16.html"
-      );
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (
@@ -1858,6 +1858,7 @@
   }
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

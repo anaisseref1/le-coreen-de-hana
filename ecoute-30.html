@@ -17,4 +17,5 @@ document.getElementById("slowButton").addEventListener("click",()=>speakAll(0.55
 const completeButton=document.getElementById("completeButton"),nextButton=document.getElementById("nextButton");function refresh(){if(localStorage.getItem(LISTENING_EXERCISE_KEY)==="completed")nextButton.style.display="block";if(window.HanaChapterProgress)HanaChapterProgress.render();}
 completeButton.addEventListener("click",()=>{localStorage.setItem(LISTENING_KEY,"in_progress");completeButton.textContent="✅ Écoute terminée";nextButton.style.display="block";refresh();});nextButton.addEventListener("click",()=>window.location.href="exercice-ecoute-31.html");window.addEventListener("pageshow",refresh);refresh();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>
