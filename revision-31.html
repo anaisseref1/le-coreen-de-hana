@@ -470,6 +470,8 @@ const REVIEW_MISTAKES_KEY = "hanaKorean_chapter31_reviewMistakes";
 const REVIEW_WEAK_KEY = "hanaKorean_chapter31_reviewWeakNotions";
 
 function guardReviewPage() {
+    return true; // Étapes du chapitre accessibles librement.
+
   const required = [UNDERSTANDING_KEY, LISTENING_EXERCISE_KEY, SPEAKING_KEY, WRITING_KEY];
   if (required.some(key => localStorage.getItem(key) !== "completed")) {
     window.location.href = "ecriture-31.html";
@@ -578,5 +580,6 @@ window.addEventListener("pageshow", () => {
 });
 if (window.HanaChapterProgress) HanaChapterProgress.render();
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

@@ -12,4 +12,5 @@
 const K="hanaKorean_chapter49_review",d=document.getElementById("done"),n=document.getElementById("next");
 function r(){if(localStorage.getItem(K)==="completed"){d.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 d.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="utilise-49.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>
