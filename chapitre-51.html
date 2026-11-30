@@ -111,4 +111,5 @@
 </main><script src="chapter-progress.js"></script><script>
 const K="hanaKorean_chapter51_understanding";const later=["hanaKorean_chapter51_listening","hanaKorean_chapter51_listeningExercise","hanaKorean_chapter51_speaking","hanaKorean_chapter51_writing","hanaKorean_chapter51_review","hanaKorean_chapter51_use","hanaKorean_chapter51_mission","hanaKorean_chapter51_completed","hanaKorean_chapter51_resume"];
 const c=document.getElementById("completeButton"),n=document.getElementById("nextButton");function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-51.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

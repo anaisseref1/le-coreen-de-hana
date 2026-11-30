@@ -148,4 +148,5 @@ function speak(t,r=.88){if(!("speechSynthesis"in window))return;const u=new Spee
 document.getElementById("a661").onclick=()=>speak("제 생각에는 좋아요. 좋다고 생각해요. 좋은 것 같아요.",.78);
 document.getElementById("a662").onclick=()=>speak("민수 씨가 피곤한 것 같아요. 제 생각에는 이 영화가 더 재미있어요. 비가 올 것 같아요. 이 방법이 좋다고 생각해요.",.84);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-67.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

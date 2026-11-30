@@ -146,4 +146,5 @@ function speak(t,r=.88){if(!("speechSynthesis"in window))return;const u=new Spee
 document.getElementById("a671").onclick=()=>speak("잘 모르겠어요. 아마 그럴 거예요. 그런 것 같아요. 아마 그런 것 같아요. 확실해요.",.78);
 document.getElementById("a672").onclick=()=>speak("민수 씨가 와요. 민수 씨가 올 것 같아요. 아마 민수 씨가 올 거예요. 잘 모르겠어요. 네, 확실해요.",.82);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-68.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

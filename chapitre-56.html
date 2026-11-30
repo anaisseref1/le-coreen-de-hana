@@ -196,4 +196,5 @@ document.getElementById("show552").onclick=()=>document.getElementById("t552").c
 document.getElementById("a553").onclick=()=>speak("아나 씨, 부탁이 있는데요. 네, 뭐예요? 내일 좀 바쁜데 이것 좀 해 줄 수 있어요? 네, 할 수 있어요. 저도 도와주고 싶은데 내일 약속이 있어요. 괜찮아요. 제가 할게요.",.9);
 document.getElementById("show553").onclick=()=>document.getElementById("t553").classList.toggle("hidden-text");
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-56.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

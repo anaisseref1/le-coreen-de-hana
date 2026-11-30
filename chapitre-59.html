@@ -182,4 +182,5 @@ document.getElementById("a582").onclick=()=>speak("아나야! 뭐 해? 어디 �
 document.getElementById("a583").onclick=()=>speak("아나야, 어디 가? 카페에 가. 누구 만나? 민수 만나. 아, 진짜? 나도 가도 돼? 당연하지! 같이 가자.",.92);
 document.getElementById("a584").onclick=()=>speak("뭐 해? 어디 가? 괜찮아? 밥 먹었어? 진짜? 맞아. 알았어. 좋아! 같이 가자!",.76);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-59.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

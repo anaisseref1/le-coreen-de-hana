@@ -94,4 +94,5 @@
 </main><script src="chapter-progress.js"></script><script>
 const K="hanaKorean_chapter40_understanding",later=["hanaKorean_chapter40_listening","hanaKorean_chapter40_listeningExercise","hanaKorean_chapter40_speaking","hanaKorean_chapter40_writing","hanaKorean_chapter40_review","hanaKorean_chapter40_use","hanaKorean_chapter40_mission","hanaKorean_chapter40_completed","hanaKorean_chapter40_resume"],c=document.getElementById("completeButton"),n=document.getElementById("nextButton");function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-40.html";r();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

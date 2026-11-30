@@ -203,4 +203,5 @@ document.getElementById("a543").onclick=()=>speak("아나 씨, 이거 뭐예요?
 document.getElementById("show543").onclick=()=>document.getElementById("t543").classList.toggle("hidden-text");
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-55.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

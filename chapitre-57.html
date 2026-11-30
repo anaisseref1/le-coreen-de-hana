@@ -188,4 +188,5 @@ document.getElementById("a563").onclick=()=>speak("다음 달에 한국에 갈 �
 document.getElementById("a564").onclick=()=>speak("주말에 부산에 갈 거예요. 정말요? 좋겠어요! 네. 친구하고 같이 가요. 아, 그래요? 부산에 자주 가요? 아니요, 이번이 두 번째예요. 진짜요?",.9);
 document.getElementById("show564").onclick=()=>document.getElementById("t564").classList.toggle("hidden-text");
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-57.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

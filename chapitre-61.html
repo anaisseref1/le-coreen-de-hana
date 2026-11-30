@@ -203,4 +203,5 @@ document.getElementById("show602").onclick=()=>document.getElementById("t602").c
 document.getElementById("a603").onclick=()=>speak("아나야, 어제 뭐 했어? 어제? 민수 씨 만나서 같이 카페 갔어. 아, 진짜? 뭐 마셨어? 나는 커피 마시고 민수 씨는 차 마셨어. 그다음에는? 그냥 좀 걷다가 집에 갔어.",1);
 document.getElementById("a604").onclick=()=>speak("어제 뭐 했어? 친구 만나서 카페 갔어. 뭐 마셨어? 커피 마셨어. 그다음에는? 집에 갔어.",.82);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-61.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

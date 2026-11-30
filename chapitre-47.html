@@ -149,4 +149,5 @@ const later=["hanaKorean_chapter47_listening","hanaKorean_chapter47_listeningExe
 const c=document.getElementById("completeButton"),n=document.getElementById("nextButton");
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-47.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

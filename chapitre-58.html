@@ -192,4 +192,5 @@ document.getElementById("a572").onclick=()=>speak("안 돼요. 오늘은 좀. �
 document.getElementById("a573").onclick=()=>speak("오늘 저녁에 같이 밥 먹어요? 오늘은 일이 있어서. 아, 그래요? 그럼 내일은요? 내일은 괜찮아요!",.88);
 document.getElementById("a574").onclick=()=>speak("오늘은 좀. 지금 좀 바쁜데요. 약속이 있어서. 가고 싶은데. 부탁이 있는데요. 조금 비싼데.",.72);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-58.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

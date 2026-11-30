@@ -202,4 +202,5 @@ document.getElementById("a592").onclick=()=>speak("아나야, 뭐 해? 내일 �
 document.getElementById("a593").onclick=()=>speak("진짜? 진짜. 진짜. 진짜.",.8);
 document.getElementById("a594").onclick=()=>speak("오케이! 고고! 노노! 응응. 내일 봐! 뭐 해? 어디야?",.76);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-60.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

@@ -205,4 +205,5 @@ document.getElementById("a623").onclick=()=>speak("어제 친구랑 식당에 �
 document.getElementById("a623b").onclick=()=>speak("어제 친구랑 식당에 갔는데 사람이 정말 많았어요. 그래서 오래 기다렸어요. 음식은 맛있었어요.",.86);
 document.getElementById("a624").onclick=()=>speak("친구랑 갔는데 진짜 재미있었어. 사진도 많이 찍었어. 그래서 늦게 집에 갔어.",.82);
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-63.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

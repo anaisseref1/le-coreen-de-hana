@@ -43,4 +43,5 @@
 <script src="chapter-progress.js"></script><script>
 const K="hanaKorean_chapter53_understanding",later=["hanaKorean_chapter53_listening","hanaKorean_chapter53_listeningExercise","hanaKorean_chapter53_speaking","hanaKorean_chapter53_writing","hanaKorean_chapter53_review","hanaKorean_chapter53_use","hanaKorean_chapter53_mission","hanaKorean_chapter53_completed","hanaKorean_chapter53_resume"],c=document.getElementById("completeButton"),n=document.getElementById("nextButton");
 function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;c.textContent="✅ Compréhension terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-53.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>
