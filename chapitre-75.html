@@ -53,4 +53,5 @@
 <script src="chapter-progress.js"></script><script>
 const K="hanaKorean_chapter75_understanding",C="hanaKorean_chapter75_completed",B="hanaKorean_badge7_unlocked",c=completeButton,n=nextButton;
 function r(){if(localStorage.getItem(C)==="completed"){localStorage.setItem(K,"completed");localStorage.setItem(B,"true");c.disabled=true;c.textContent="🏆 Module 7 terminé";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
-c.onclick=()=>{["understanding","listening","listeningExercise","speaking","writing","review","use","mission"].forEach(s=>localStorage.setItem("hanaKorean_chapter75_"+s,"completed"));localStorage.setItem(C,"completed");localStorage.setItem(B,"true");r()};n.onclick=()=>location.href="resume-75.html";r();</script></body></html>
+c.onclick=()=>{["understanding","listening","listeningExercise","speaking","writing","review","use","mission"].forEach(s=>localStorage.setItem("hanaKorean_chapter75_"+s,"completed"));localStorage.setItem(C,"completed");localStorage.setItem(B,"true");r()};n.onclick=()=>location.href="resume-75.html";r();</script>  <script src="hana-ux.js"></script>
+</body></html>

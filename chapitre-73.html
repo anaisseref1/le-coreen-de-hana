@@ -26,4 +26,5 @@ const K="hanaKorean_chapter73_understanding",later=["hanaKorean_chapter73_listen
 function speak(t,r=.86){if(!("speechSynthesis"in window))return;const u=new SpeechSynthesisUtterance(t);u.lang="ko-KR";u.rate=r;speechSynthesis.cancel();speechSynthesis.speak(u)}
 a721.onclick=()=>speak("앞으로. 언젠가. 꿈이 있어요. 목표가 있어요. 꼭 이루고 싶어요. 계속 노력할게요.",.78);
 a722.onclick=()=>speak("앞으로 한국어를 더 잘하고 싶어요. 목표가 있어요. 한국어로 자연스럽게 대화하고 싶어요. 언젠가 한국에서 오래 여행하고 싶어요.",.82);
-function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;n.style.display="block"}}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-73.html";r();</script></body></html>
+function r(){if(localStorage.getItem(K)!=="completed"&&later.some(x=>localStorage.getItem(x)==="completed"))localStorage.setItem(K,"completed");if(localStorage.getItem(K)==="completed"){c.disabled=true;n.style.display="block"}}c.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="ecoute-73.html";r();</script>  <script src="hana-ux.js"></script>
+</body></html>
