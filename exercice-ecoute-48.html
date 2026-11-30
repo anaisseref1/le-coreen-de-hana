@@ -16,4 +16,5 @@
 const P="hanaKorean_chapter48_listening",K="hanaKorean_chapter48_listeningExercise";if(localStorage.getItem(P)!=="completed")location.href="ecoute-48.html";
 const qs=[...document.querySelectorAll(".q")],n=document.getElementById("next");qs.forEach(q=>q.querySelectorAll("button").forEach(b=>b.onclick=()=>{if(q.dataset.done==="true")return;if(b.dataset.choice===q.dataset.answer){q.dataset.done="true";q.querySelector(".f").textContent="✅ Très bien !";q.querySelectorAll("button").forEach(x=>x.disabled=true);if(qs.every(x=>x.dataset.done==="true")){localStorage.setItem(K,"completed");n.style.display="block";if(window.HanaChapterProgress)HanaChapterProgress.render()}}else{b.disabled=true;q.querySelector(".f").textContent="💙 Essaie encore."}}));
 if(localStorage.getItem(K)==="completed")n.style.display="block";n.onclick=()=>location.href="parle-48.html";if(window.HanaChapterProgress)HanaChapterProgress.render();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

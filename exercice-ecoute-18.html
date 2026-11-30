@@ -847,15 +847,15 @@
     "hanaKorean_chapter18_listeningMistakes";
 
   function guardListeningExerciseAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (
       localStorage.getItem(
         UNDERSTANDING_KEY
       ) !== "completed"
     ) {
-      window.location.replace(
-        "chapitre-18.html"
-      );
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (
@@ -863,10 +863,8 @@
         LISTENING_KEY
       ) === null
     ) {
-      window.location.replace(
-        "ecoute-18.html"
-      );
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     return true;
@@ -1524,6 +1522,7 @@ let incorrectAttempts = 0;
     );
   }
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

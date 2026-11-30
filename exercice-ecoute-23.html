@@ -552,14 +552,16 @@
   }
 
   function guardListeningExerciseAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (localStorage.getItem(understandingKey) !== "completed") {
-      window.location.replace("chapitre-23.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     if (localStorage.getItem(listeningKey) === null) {
-      window.location.replace("ecoute-23.html");
-      return false;
+      /* Navigation entre les étapes désormais libre. */
+      /* Cette étape n’empêche plus l’accès. */
     }
 
     return true;
@@ -1131,6 +1133,7 @@
   });
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

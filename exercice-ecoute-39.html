@@ -13,4 +13,5 @@ const qs=[...document.querySelectorAll(".q")],n=document.getElementById("nextBut
 qs.forEach(q=>q.querySelectorAll("[data-choice]").forEach(b=>b.onclick=()=>{if(q.dataset.done==="true")return;if(b.dataset.choice===q.dataset.answer){q.dataset.done="true";q.querySelector(".feedback").textContent="✅ Très bien !";q.querySelectorAll("button").forEach(x=>x.disabled=true);if(qs.every(x=>x.dataset.done==="true")){localStorage.setItem(KEY,"completed");n.style.display="block";if(window.HanaChapterProgress)HanaChapterProgress.render()}}else{b.disabled=true;q.querySelector(".feedback").textContent="💙 Essaie encore."}}));
 if(localStorage.getItem(KEY)==="completed"){qs.forEach(q=>q.querySelectorAll("button").forEach(b=>b.disabled=true));n.style.display="block"}n.onclick=()=>location.href="parle-39.html";if(window.HanaChapterProgress)HanaChapterProgress.render();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

@@ -498,6 +498,8 @@
   let listeningMistakes = Number(localStorage.getItem(mistakesKey) || 0);
 
   function guardListeningExercise() {
+    return true; // Étapes du chapitre accessibles librement.
+
     if (localStorage.getItem(understandingKey) !== "completed") {
       window.location.href = "chapitre-31.html";
       return false;
@@ -1061,5 +1063,6 @@
     };
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>
