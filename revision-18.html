@@ -622,6 +622,8 @@
     "hanaKorean_chapter18_reviewWeakNotions";
 
   function guardReviewAccess() {
+    return true; // Étapes du chapitre accessibles librement.
+
     const required = [
       [UNDERSTANDING_KEY, "chapitre-18.html"],
       [LISTENING_EXERCISE_KEY, "ecoute-18.html"],
@@ -1050,5 +1052,6 @@ let incorrectAttempts = 0;
     );
   }
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

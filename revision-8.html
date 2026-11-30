@@ -42,9 +42,7 @@
       ) !== "completed"
     ) {
 
-      window.location.replace(
-        "parle-8.html"
-      );
+      /* Navigation entre les étapes désormais libre. */
 
     }
 
@@ -1005,10 +1003,7 @@
         /[.,!?？！。]/g,
         ""
       )
-      .replace(
-        /\s+/g,
-        " "
-      );
+      .replace(/\s+/g, "");
 
   }
 
@@ -1145,8 +1140,7 @@
 
 
     if (
-      answer ===
-      "몇시예요"
+      HanaUX.equalKorean(answer, "몇시예요")
     ) {
 
       success(
@@ -1162,8 +1156,7 @@
 
 
     if (
-      answer ===
-      "몇시에"
+      HanaUX.equalKorean(answer, "몇시에")
     ) {
 
       error(
@@ -1239,8 +1232,7 @@
 
 
     if (
-      answer ===
-      "일곱시예요"
+      HanaUX.equalKorean(answer, "일곱시예요")
     ) {
 
       success(
@@ -1276,8 +1268,7 @@
 
 
     if (
-      answer ===
-      "일곱시"
+      HanaUX.equalKorean(answer, "일곱시")
     ) {
 
       error(
@@ -1446,8 +1437,7 @@
 
 
     if (
-      sentence ===
-      "두 시|반이에요"
+      HanaUX.equalKorean(sentence, "두 시|반이에요")
     ) {
 
       success(
@@ -1516,8 +1506,7 @@
 
 
     if (
-      answer ===
-      "몇시에일어나요"
+      HanaUX.equalKorean(answer, "몇시에일어나요")
     ) {
 
       success(
@@ -1533,8 +1522,7 @@
 
 
     if (
-      answer ===
-      "몇시예요"
+      HanaUX.equalKorean(answer, "몇시예요")
     ) {
 
       error(
@@ -1633,8 +1621,7 @@
 
 
     if (
-      answer ===
-      "오전일곱시에일어나요"
+      HanaUX.equalKorean(answer, "오전일곱시에일어나요")
     ) {
 
       success(
@@ -1650,8 +1637,7 @@
 
 
     if (
-      answer ===
-      "일곱시에일어나요"
+      HanaUX.equalKorean(answer, "일곱시에일어나요")
     ) {
 
       error(
@@ -1772,8 +1758,7 @@
 
 
     if (
-      answer ===
-      "오후일곱시반에공부해요"
+      HanaUX.equalKorean(answer, "오후일곱시반에공부해요")
     ) {
 
       success(
@@ -2081,6 +2066,7 @@
   );
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

@@ -42,9 +42,7 @@
       ) !== "completed"
     ) {
 
-      window.location.replace(
-        "ecriture-6.html"
-      );
+      /* Navigation entre les étapes désormais libre. */
 
     }
 
@@ -953,10 +951,7 @@
         /[.,!?？！。]/g,
         ""
       )
-      .replace(
-        /\s+/g,
-        " "
-      );
+      .replace(/\s+/g, "");
 
   }
 
@@ -1366,8 +1361,7 @@
 
 
     if (
-      answer ===
-      "제엄마예요"
+      HanaUX.equalKorean(answer, "제엄마예요")
     ) {
 
       success(
@@ -1461,8 +1455,7 @@
 
 
     if (
-      answer ===
-      "제가족사진이에요"
+      HanaUX.equalKorean(answer, "제가족사진이에요")
     ) {
 
       success(
@@ -1747,6 +1740,7 @@
   );
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>
