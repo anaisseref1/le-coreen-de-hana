@@ -726,6 +726,8 @@ const REVISION_NOTIONS_KEY = "hanaKorean_chapter31_revisionNotions";
 const JOURNAL_KEY = "hanaKorean_chapter31_writingJournal";
 
 function guardWritingPage() {
+    return true; // Étapes du chapitre accessibles librement.
+
   if (localStorage.getItem(UNDERSTANDING_KEY) !== "completed") {
     window.location.href = "chapitre-31.html";
     return false;
@@ -864,5 +866,6 @@ window.addEventListener("pageshow", () => {
 });
 if (window.HanaChapterProgress) HanaChapterProgress.render();
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 </html>

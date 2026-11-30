@@ -9,4 +9,5 @@
 <script src="chapter-progress.js"></script><script>
 const PREV="hanaKorean_chapter39_speaking",KEY="hanaKorean_chapter39_writing",F="hanaKorean_chapter39_writingFree";if(localStorage.getItem(PREV)!=="completed")location.href="parle-39.html";const d=document.getElementById("done"),n=document.getElementById("next"),f=document.getElementById("free");f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(KEY)==="completed"){d.disabled=true;d.textContent="✅ Écriture terminée";n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}d.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(KEY,"completed");r()};n.onclick=()=>location.href="revision-39.html";r();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

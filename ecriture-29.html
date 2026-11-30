@@ -24,4 +24,5 @@ exercises.forEach(ex=>{const button=ex.querySelector("button");const input=ex.qu
 function refresh(){if(localStorage.getItem(WRITING_KEY)==="completed"){completeButton.style.display="block";completeButton.textContent="✅ Écriture validée";nextButton.style.display="block";}if(window.HanaChapterProgress)HanaChapterProgress.render();}
 completeButton.addEventListener("click",()=>{localStorage.setItem(WRITING_KEY,"completed");localStorage.setItem(MISTAKES_KEY,String(mistakes));localStorage.setItem(REVISION_NOTIONS_KEY,JSON.stringify(Array.from(weakNotions)));refresh();});nextButton.addEventListener("click",()=>window.location.href="revision-29.html");window.addEventListener("pageshow",refresh);refresh();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

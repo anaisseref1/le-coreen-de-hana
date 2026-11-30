@@ -42,9 +42,7 @@
       ) !== "completed"
     ) {
 
-      window.location.replace(
-        "parle-12.html"
-      );
+      /* Navigation entre les étapes désormais libre. */
 
     }
 
@@ -1015,10 +1013,7 @@
         /[.,!?？！。]/g,
         ""
       )
-      .replace(
-        /\s+/g,
-        " "
-      );
+      .replace(/\s+/g, "");
 
   }
 
@@ -1155,8 +1150,7 @@
 
 
     if (
-      answer ===
-      "얼마예요"
+      HanaUX.equalKorean(answer, "얼마예요")
     ) {
 
       success(
@@ -1230,8 +1224,7 @@
 
 
     if (
-      answer ===
-      "이거얼마예요"
+      HanaUX.equalKorean(answer, "이거얼마예요")
     ) {
 
       success(
@@ -1247,8 +1240,7 @@
 
 
     if (
-      answer ===
-      "이것얼마예요"
+      HanaUX.equalKorean(answer, "이것얼마예요")
     ) {
 
       error(
@@ -1266,8 +1258,7 @@
 
 
     if (
-      answer ===
-      "얼마예요"
+      HanaUX.equalKorean(answer, "얼마예요")
     ) {
 
       error(
@@ -1459,8 +1450,7 @@
 
 
     if (
-      sentence ===
-      "만오천|원이에요"
+      HanaUX.equalKorean(sentence, "만오천|원이에요")
     ) {
 
       success(
@@ -1529,8 +1519,7 @@
 
 
     if (
-      answer ===
-      "비싸요"
+      HanaUX.equalKorean(answer, "비싸요")
     ) {
 
       success(
@@ -1546,8 +1535,7 @@
 
 
     if (
-      answer ===
-      "싸요"
+      HanaUX.equalKorean(answer, "싸요")
     ) {
 
       error(
@@ -1600,8 +1588,7 @@
 
 
     if (
-      answer ===
-      "싸요"
+      HanaUX.equalKorean(answer, "싸요")
     ) {
 
       success(
@@ -1617,8 +1604,7 @@
 
 
     if (
-      answer ===
-      "비싸요"
+      HanaUX.equalKorean(answer, "비싸요")
     ) {
 
       error(
@@ -1636,8 +1622,7 @@
 
 
     if (
-      answer ===
-      "사요"
+      HanaUX.equalKorean(answer, "사요")
     ) {
 
       error(
@@ -1692,8 +1677,7 @@
 
 
     if (
-      answer ===
-      "이거주세요"
+      HanaUX.equalKorean(answer, "이거주세요")
     ) {
 
       success(
@@ -1709,8 +1693,7 @@
 
 
     if (
-      answer ===
-      "이것주세요"
+      HanaUX.equalKorean(answer, "이것주세요")
     ) {
 
       error(
@@ -1728,8 +1711,7 @@
 
 
     if (
-      answer ===
-      "이거"
+      HanaUX.equalKorean(answer, "이거")
     ) {
 
       error(
@@ -1973,6 +1955,7 @@
   );
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

@@ -4,4 +4,5 @@
 <section class="card"><h2>✈️ Ma checklist</h2><p>Écris au moins 6 choses à faire avant ton voyage.</p><textarea id="free" rows="12" placeholder="여권을 확인해야 해요.&#10;..."></textarea></section><button id="done" style="width:100%">✅ J'ai terminé l'écriture</button><button id="next" style="display:none;width:100%">🧠 Révision</button></main><script src="chapter-progress.js"></script><script>
 const P="hanaKorean_chapter40_speaking",K="hanaKorean_chapter40_writing",F="hanaKorean_chapter40_writingFree";if(localStorage.getItem(P)!=="completed")location.href="parle-40.html";const d=document.getElementById("done"),n=document.getElementById("next"),f=document.getElementById("free");f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(K)==="completed"){d.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}d.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="revision-40.html";r();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

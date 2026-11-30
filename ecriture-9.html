@@ -38,9 +38,7 @@
       ) !== "completed"
     ) {
 
-      window.location.replace(
-        "parle-9.html"
-      );
+      /* Navigation entre les étapes désormais libre. */
 
     }
 
@@ -916,7 +914,7 @@
     return text
       .trim()
       .replace(/[.,!?？！。]/g, "")
-      .replace(/\s+/g, " ");
+      .replace(/\s+/g, "");
 
   }
 
@@ -1024,7 +1022,7 @@
 
 
     if (
-      answer === "어떻게가요"
+      HanaUX.equalKorean(answer, "어떻게가요")
     ) {
 
       success(
@@ -1084,7 +1082,7 @@
 
 
     if (
-      answer === "서울역에어떻게가요"
+      HanaUX.equalKorean(answer, "서울역에어떻게가요")
     ) {
 
       success(
@@ -1099,7 +1097,7 @@
 
 
     if (
-      answer === "어떻게가요"
+      HanaUX.equalKorean(answer, "어떻게가요")
     ) {
 
       error(
@@ -1282,8 +1280,7 @@
 
 
     if (
-      sentence ===
-      "지하철로|가요"
+      HanaUX.equalKorean(sentence, "지하철로|가요")
     ) {
 
       success(
@@ -1342,8 +1339,7 @@
 
 
     if (
-      answer ===
-      "지하철을타요"
+      HanaUX.equalKorean(answer, "지하철을타요")
     ) {
 
       success(
@@ -1358,8 +1354,7 @@
 
 
     if (
-      answer ===
-      "지하철로가요"
+      HanaUX.equalKorean(answer, "지하철로가요")
     ) {
 
       error(
@@ -1421,8 +1416,7 @@
 
 
     if (
-      answer ===
-      "어디에서내려요"
+      HanaUX.equalKorean(answer, "어디에서내려요")
     ) {
 
       success(
@@ -1437,7 +1431,7 @@
 
 
     if (
-      answer === "어디"
+      HanaUX.equalKorean(answer, "어디")
     ) {
 
       error(
@@ -1517,8 +1511,7 @@
 
 
     if (
-      answer ===
-      "서울역에서내려요"
+      HanaUX.equalKorean(answer, "서울역에서내려요")
     ) {
 
       success(
@@ -1751,6 +1744,7 @@
   );
 
 </script>
+  <script src="hana-ux.js"></script>
 </body>
 
 </html>

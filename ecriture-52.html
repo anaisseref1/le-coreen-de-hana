@@ -10,4 +10,5 @@
 <button id="done" style="width:100%">✅ Terminé</button><button id="next" style="display:none;width:100%">🧠 Révision</button></main>
 <script src="chapter-progress.js"></script><script>
 const K="hanaKorean_chapter52_writing",F="hanaKorean_chapter52_writingFree",f=document.getElementById("free"),d=document.getElementById("done"),n=document.getElementById("next");f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);function r(){if(localStorage.getItem(K)==="completed"){d.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}d.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="revision-52.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

@@ -20,4 +20,5 @@ let saved={};try{saved=JSON.parse(localStorage.getItem(F)||"{}")}catch(e){}
 ids.forEach(id=>{const el=document.getElementById(id);el.value=saved[id]||"";el.oninput=()=>{const x={};ids.forEach(k=>x[k]=document.getElementById(k).value);localStorage.setItem(F,JSON.stringify(x))}});
 function r(){if(localStorage.getItem(K)==="completed"){d.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 d.onclick=()=>{localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="revision-54.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>

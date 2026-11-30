@@ -18,4 +18,5 @@ const K="hanaKorean_chapter45_writing",F="hanaKorean_chapter45_writingFree",f=do
 f.value=localStorage.getItem(F)||"";f.oninput=()=>localStorage.setItem(F,f.value);
 function r(){if(localStorage.getItem(K)==="completed"){d.disabled=true;n.style.display="block"}if(window.HanaChapterProgress)HanaChapterProgress.render()}
 d.onclick=()=>{localStorage.setItem(F,f.value);localStorage.setItem(K,"completed");r()};n.onclick=()=>location.href="revision-45.html";r();
-</script></body></html>
+</script>  <script src="hana-ux.js"></script>
+</body></html>
