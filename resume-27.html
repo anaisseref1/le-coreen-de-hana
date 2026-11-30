@@ -16,4 +16,5 @@
 const REQUIRED_KEY="hanaKorean_chapter27_use",LEGACY_MISSION_KEY="hanaKorean_chapter27_mission",LEGACY_COMPLETED_KEY="hanaKorean_chapter27_completed",SUMMARY_KEY="hanaKorean_chapter27_resume";
 function migrate(){if(localStorage.getItem(REQUIRED_KEY)!=="completed"&&(localStorage.getItem(LEGACY_MISSION_KEY)==="completed"||localStorage.getItem(LEGACY_COMPLETED_KEY)==="completed"))localStorage.setItem(REQUIRED_KEY,"completed");}function guard(){migrate();if(localStorage.getItem(REQUIRED_KEY)!=="completed"){window.location.href="utilise-27.html";return false;}localStorage.setItem(SUMMARY_KEY,"completed");if(window.HanaChapterProgress)HanaChapterProgress.render();return true;}window.addEventListener("pageshow",guard);guard();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>

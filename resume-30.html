@@ -16,4 +16,5 @@ function migrateLegacyProgress(){if(localStorage.getItem(REQUIRED_KEY)!=="comple
 function guardAndCompleteSummary(){migrateLegacyProgress();if(localStorage.getItem(REQUIRED_KEY)!=="completed"){window.location.href="utilise-30.html";return false;}localStorage.setItem(SUMMARY_KEY,"completed");if(window.HanaChapterProgress)HanaChapterProgress.render();return true;}
 window.addEventListener("pageshow",guardAndCompleteSummary);guardAndCompleteSummary();
 </script>
+  <script src="hana-ux.js"></script>
 </body></html>
